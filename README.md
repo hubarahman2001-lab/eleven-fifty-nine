@@ -24,6 +24,27 @@ A party game for one big screen and everybody's phone. 2 to 24 people, two teams
 
 **A pause at any time:** the key in the corner of the big screen, the space bar, or the captain's phone. Everything stands still, on all phones too. There you can also read the rules again, skip a game, choose other games, start the fireworks or go back to the start. Everybody stays in, with the same team.
 
+## The thirteen games
+
+| Team games | |
+|---|---|
+| **Tug the Moon** | Tap fast to pull the clock's hand to your side. Bell? Hands off! |
+| **All Hands!** | Shout your order: somebody in your crew has the button for it |
+| **Hold the Cake** | Carry one giant cake together and keep it in the middle |
+| **Flame Run** | The flame reaches your lantern? Tap right then |
+| **Same Thought** | No talking! Tap the answer most of your team will take |
+
+| Everybody for themselves | (the points still count for the team) |
+|---|---|
+| **Dead On** | Let go at exactly the right second |
+| **Rocket Row** | Stop the spark on the glowing mark, your rocket flies |
+| **Sharp Eyes** | Watch the fireworks, the question comes afterwards |
+| **Paint the Sky** | Everybody draws one line of the same picture |
+| **Who Wrote That?** | Finish a line, then guess who wrote which |
+| **Echo** | Tap the lanterns in the same order |
+| **Add Us Up** | Guess the sum of the whole room |
+| **Pass the Sparkler** | Pass it on before it goes out |
+
 ## The evening of 31 December
 
 1. **In the afternoon, 10 minutes:** try it once with two phones, best one iPhone and one Android. Play two games, then press **Fireworks now** and listen whether the sound comes out of the TV. This does not disturb the real midnight.
